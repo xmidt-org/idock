@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/idock instead.
 module github.com/xmidt-org/idock
 
 go 1.21.3
